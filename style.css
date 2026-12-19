@@ -1,0 +1,11 @@
+.sections { display: flex; gap: 50px; padding: 20px; }
+
+
+.left, .right { flex: 1; padding: 25px; background-color: white; border-radius: 10px; }
+
+
+.left2, .right2 { padding: 20px; background-color: white; border-radius: 20px; width: 300px; float: left; height: 300px; margin-bottom: 15px; }
+
+
+
+
